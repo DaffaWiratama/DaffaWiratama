@@ -16,7 +16,7 @@
 
 ---
 
-### 🧬 Computer Science Student @ UGM | Software & Hardware Tinkerer
+### Computer Science Student @ UGM | Software & Hardware Tinkerer
 
 I'm a Computer Science student at **Universitas Gadjah Mada (UGM)** with a deep passion for the intersection of computer science, natural sciences, and human health. My long-term goal is to dive into **bioinformatics and computational biology** research.
 
@@ -64,24 +64,24 @@ Whether I'm configuring a Linux home server, writing C++ for an Arduino build, o
 <summary><h3>🔭 What I'm Currently Working On (click to expand)</h3></summary>
 <br>
 
-- 🤖 **Software Development** — Building Python-based chatbot interfaces and text-based simulation/tycoon games
-- 🔌 **Hardware Prototyping** — Programming Arduino LCD displays with time-synchronized outputs
-- 🃏 **Game Design** — Developing the structural mechanics, card types, and turn phases for a custom tactical trading card game, *Elysian Forge: Duel 13 Ronde*
-- ✍️ **Creative Writing** — Drafting a 21-chapter science fiction novel centered around quantum physics and Schrödinger's cat
+- **Software Development** — Building Python-based chatbot interfaces and text-based simulation/tycoon games
+- **Hardware Prototyping** — Programming Arduino LCD displays with time-synchronized outputs
+- **Game Design** — Developing the structural mechanics, card types, and turn phases for a custom tactical trading card game, *Elysian Forge: Duel 13 Ronde*
+- **Creative Writing** — Drafting a 21-chapter science fiction novel centered around quantum physics and Schrödinger's cat
 
 </details>
 
 <br>
 
-### 🌱 Academic & Leadership Journey
+### Academic & Leadership Journey
 
-- 🎓 Studying Computer Science at **Universitas Gadjah Mada (UGM)**
-- 🤝 Serving as **Hubungan Masyarakat dan Jaringan Staff** at KMFM (Keluarga Muslim Fakultas MIPA)
-- 🧮 Continuously exploring advanced mathematics, analytical geometry, and theoretical physics
+- Studying Computer Science at **Universitas Gadjah Mada (UGM)**
+- Serving as **Hubungan Masyarakat dan Jaringan Staff** at KMFM (Keluarga Muslim Fakultas MIPA)
+- Continuously exploring advanced mathematics, analytical geometry, and theoretical physics
 
 <br>
 
-### ⚡ Outside of Tech
+### Outside of Tech
 
 When I'm not studying or writing code, you can usually find me shooting macro photography of insects and nature, reading literature, or optimizing my PC for games like *Wuthering Waves* and *Punishing: Gray Raven*.
 
@@ -89,7 +89,7 @@ When I'm not studying or writing code, you can usually find me shooting macro ph
 
 ---
 
-### 📊 GitHub Stats
+### GitHub Stats
 
 <div align="center">
 
@@ -101,7 +101,7 @@ When I'm not studying or writing code, you can usually find me shooting macro ph
 </div>
 
 <details>
-<summary align="center">🏆 GitHub Trophies (click to expand)</summary>
+<summary align="center"> GitHub Trophies (currently don't have)</summary>
 <div align="center">
 <img src="https://github-profile-trophy.vercel.app/?username=DaffaWiratama&theme=tokyonight&no-frame=true&row=1&column=7" />
 </div>
@@ -109,7 +109,7 @@ When I'm not studying or writing code, you can usually find me shooting macro ph
 
 <br>
 
-### 🐍 Contribution Snake
+### Contribution Snake
 
 <div align="center">
 <img src="https://raw.githubusercontent.com/DaffaWiratama/DaffaWiratama/output/github-contribution-grid-snake-dark.svg" />
